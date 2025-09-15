@@ -1,0 +1,15 @@
+<h1>sainadhkad</h1>
+git config --global user.name(user name kosam)
+git config --global user.mail(usergmail kosam)
+git config --list(user password and mail)
+
+<h1> git add --all
+git commit-m 'abc'
+
+git status
+
+git add .(git loo commit chestundhiii all files at a time red to greeen)
+
+only one file commited means ((eg: index.html.txt))
+
+
