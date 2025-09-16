@@ -11,6 +11,7 @@
 7)git add .(git loo commit chestundhiii all files at a time red to greeen)
 
 8)only one file commited means ((eg: index.html.txt))
+ex; git add home.html
 
 git commit -m 'added new file changes record'(in between the comas is message write any thing).
 
@@ -28,7 +29,7 @@ https://github.com/KSainadh123/Projectone.git
 
 2)git remote -v(projectname will be displayed in git main page)
 
-3)git push orgin master.
+3)git push orgin master(refresh page)
 
 
 
