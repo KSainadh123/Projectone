@@ -1,15 +1,39 @@
 <h1>sainadhkad</h1>
-git config --global user.name(user name kosam)
-git config --global user.mail(usergmail kosam)
-git config --list(user password and mail)
+1)git config --global user.name(user name kosam)
+2)git config --global user.mail(usergmail kosam)
+3)git config --list(user password and mail)
 
-<h1> git add --all
-git commit-m 'abc'
+4)<h1> git add --all
+5)git commit -m 'abc'
 
-git status
+6)git status
 
-git add .(git loo commit chestundhiii all files at a time red to greeen)
+7)git add .(git loo commit chestundhiii all files at a time red to greeen)
 
-only one file commited means ((eg: index.html.txt))
+8)only one file commited means ((eg: index.html.txt))
+
+git commit -m 'added new file changes record'(in between the comas is message write any thing).
+
+9)git log
+to check the all changes....
+
+next part
+
+local repo to  git hub(push)
+********************************
+**************************************
+
+1)git remote add orgin
+https://github.com/KSainadh123/Projectone.git
+
+2)git remote -v(projectname will be displayed in git main page)
+
+3)git push orgin master.
+
+
+
+
+
+
 
 
